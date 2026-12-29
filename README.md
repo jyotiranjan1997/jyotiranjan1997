@@ -67,6 +67,7 @@
 
 **Integrations**<br />
 ![OpenAI API](https://img.shields.io/badge/-OpenAI%20API-05122A?style=flat)
+![Gemini API](https://img.shields.io/badge/-Gemini%20API-05122A?style=flat&logo=googlegemini)
 ![PhonePe](https://img.shields.io/badge/-PhonePe-05122A?style=flat&logo=phonepe)
 ![Interakt WhatsApp API](https://img.shields.io/badge/-Interakt%20WhatsApp%20API-05122A?style=flat&logo=whatsapp)
 ![Slack Bots](https://img.shields.io/badge/-Slack%20Bots-05122A?style=flat)
@@ -86,14 +87,19 @@
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [B2B Partners Portal](https://partner.searcheducation.in/login) | Admissions portal for global partners, with role-based dashboards, search, filters and WhatsApp/email alerts | React, Node.js, Express.js, MongoDB |
 | [Search Education](https://www.searcheducation.in/) | Company website and course finder, and its main lead channel | Next.js, React, Node.js, Tailwind CSS |
-| Testifyi ([web](https://www.testifyi.com/), [iOS](https://apps.apple.com/in/app/testifyi/id6748741811), [Android](https://play.google.com/store/apps/details?id=com.testifyi)) | IELTS/PTE preparation platform with a published mobile app | MERN, React Native |
+| [Testifyi Website](https://www.testifyi.com/) | IELTS/PTE preparation platform with login and student dashboards | React, Node.js, Express.js, MongoDB |
+| Testifyi Mobile App ([iOS](https://apps.apple.com/in/app/testifyi/id6748741811), [Android](https://play.google.com/store/apps/details?id=com.testifyi)) | Student app for IELTS/PTE preparation, published on the App Store and Google Play | React Native, TypeScript |
+| [B2B Partners Portal](https://partner.searcheducation.in/login) | Admissions portal for global partners, with role-based dashboards, search, filters and WhatsApp/email alerts | React, Node.js, Express.js, MongoDB |
+| [Testifyi CRM](https://crm.testifyi.com/) | Internal portal for student admissions, counselling, attendance, and trainer and batch scheduling | React |
 
 **Code you can read here**
 
 | Repository | What it is | Built with |
 | --- | --- | --- |
+| [prashnivo](https://github.com/jyotiranjan1997/prashnivo) | Timed mock exams and AI interviews for government and IT jobs in India ([live site](https://prashnivo-six.vercel.app/)) | Next.js 16, React 19, TypeScript, MongoDB, Gemini API |
+| Testifyi-Mobile-App (private repo) | IELTS/PTE preparation app, live on the [App Store](https://apps.apple.com/in/app/testifyi/id6748741811) and [Google Play](https://play.google.com/store/apps/details?id=com.testifyi) | React Native, TypeScript |
+| [my-Portfolio-app](https://github.com/jyotiranjan1997/my-Portfolio-app) | My portfolio site ([live site](https://www.jyotiranjantech.in)) | Next.js, React, Tailwind CSS |
 | [chat-backend](https://github.com/jyotiranjan1997/chat-backend) | 1:1 and group chat APIs with read receipts, last seen, and message edit/delete | TypeScript, Express.js, MySQL, Firestore |
 | [purple-merit-assignment](https://github.com/jyotiranjan1997/purple-merit-assignment) | Creator onboarding and bookings dashboard, built from a Figma design ([live demo](https://purple-merit-assign-1.netlify.app/)) | React, Vite |
 | [BeautyCart](https://github.com/jyotiranjan1997/BeautyCart) | E-commerce store built solo in 6 days ([live demo](https://beautycart.vercel.app/)) | React, Redux, Node.js, MongoDB |
